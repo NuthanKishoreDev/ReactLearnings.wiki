@@ -235,12 +235,11 @@ The root element is present inside index.html
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
 </body>
+
 Elements can also be rendered by using the ReactDOM.render method as shown below:
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
-  <h1>Hello React!</h1>
-);
+root.render('<h1>Hello React!</h1>');
 StrictMode
 
 React.StrictMode: It is a helper component which helps the developers in identifying the problems in the application. The React.StrictMode component does not render any visible UI
