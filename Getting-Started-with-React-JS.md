@@ -91,6 +91,14 @@ You handle nested components in React by breaking down the UI into smaller, reus
 
 Can you explain the concept of JSX in React, and how it allows you to write HTML-like syntax in your JavaScript code?
 
-JSX is a syntax extension for JavaScript that allows you to write HTML-like syntax in your JavaScript code. It is used to describe the structure of the UI in React components, and is transformed into JavaScript at build time. It makes it easier to write and reason about UI code
+JSX is a syntax extension for JavaScript that allows you to write HTML-like syntax in your JavaScript code. It is used to describe the structure of the UI in React components, and is transformed into JavaScript at build time. It makes it easier to write and reason about UI code.
+
+***
+### React Components : summary
+1. React allows developers to create 2 types of components
+     a. Class components
+     b. Functional components
+2. Functional components are javascript functions which return HTML elements using React.createElement method.
+3. The component can be rendered to the DOM using the ReactDOM.render method.
 
  
